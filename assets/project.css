@@ -9,20 +9,26 @@ a.badge-link {
   padding: 0.5rem 0.75rem;
   margin: 0.25rem;
   color: #1d293d;
+}
 
-  img {
-    width: 2rem;
-    aspect-ratio: 1;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    border: solid 1px #99a9c5;
-    color: #bfcbdf;
-  }
+.badge-link img {
+  width: 2rem;
+  aspect-ratio: 1;
 }
 
 a.badge-link:hover {
-  background-color: oklch(94.7% .003 264.542);
+  background-color: #ecedef;
+}
+
+@media (prefers-color-scheme: dark) {
+  a.badge-link:hover {
+    background-color: #373737;
+  }
+
+  a.badge-link {
+    border: solid 1px #99a9c5;
+    color: #bfcbdf;
+  }
 }
 
 .badges {
@@ -30,8 +36,10 @@ a.badge-link:hover {
   justify-content: center;
   margin-block: 1rem;
   gap: 1rem;
+}
 
-  @media screen and (max-width: 38em) {
+@media screen and (max-width: 38em) {
+  .badges {
     flex-direction: column;
   }
 }

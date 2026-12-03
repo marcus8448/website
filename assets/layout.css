@@ -21,8 +21,11 @@ body {
 
 main:not(:empty) {
   margin-block: 1rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px dashed var(--text);
+}
+
+body:has(main:not(:empty)) .page-footer {
+  border-top: 1px dashed var(--text);
+  padding-top: 1rem;
 }
 
 .container {
@@ -50,12 +53,14 @@ main:not(:empty) {
 }
 
 .page-header .heading .avatar {
+  display: block;
   width: 6rem;
   aspect-ratio: 1;
   border-radius: 1rem;
 }
 
 .page-header .heading .title {
+  font-weight: 600;
   font-size: 4rem;
   margin: 0;
 }

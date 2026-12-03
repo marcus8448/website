@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f1f1f1" media="prefers-color-scheme: light"/>
-  <meta name="theme-color" content="#232529" media="prefers-color-scheme: dark"/>
+  <meta name="theme-color" content="#f1f1f1" media="(prefers-color-scheme: light)"/>
+  <meta name="theme-color" content="#232529" media="(prefers-color-scheme: dark)"/>
 
   <meta name="author" content='{{ .Param "author" }}'/>
   <meta name="description" content="{{ .Description }}"/>
@@ -24,6 +24,7 @@
   {{- with (templates.Defer (dict "key" "global")) -}}
   {{- partial "css-bundle.html" (dict "files" (slice "vars.css" "base.css" "layout.css" "content.css" "util.css") "name" "css/bundle.css" ) -}}
   {{- partial "mobile-css.html" "mobile.css" -}}
+  {{- partial "css-print.html" "print.css" -}}
   {{- end -}}
   {{- block "css" . -}}
   {{- end -}}
@@ -34,19 +35,26 @@
   <header class="page-header">
     <div class="heading">
       <a href="{{ .Site.BaseURL }}" aria-label="Homepage" draggable="false">
-        <img src="https://avatars.githubusercontent.com/u/28928887?size=16" alt="marcus8448's Profile Picture" class="avatar"><!--
-      --></a><hgroup>
+        <img src="https://avatars.githubusercontent.com/u/28928887?size=16" alt="Profile Picture" class="avatar"><!--
+      --></a>
+      <hgroup>
+        {{- if .IsHome -}}
+        <h1 class="title">{{ .Site.Title }}</h1>
+        {{- else -}}
         <h2 class="title">{{ .Site.Title }}</h2>
+        {{- end -}}
         <p class="subtitle">{{ default (.Site.Param "blurb") (.Page.Param "blurb") }}</p>
       </hgroup>
     </div>
-    <ul class="links">
-      <li><a href="/about">About</a></li>
-<!--      <li><a href="/blog">Blog</a></li>-->
-      <li><a href="/projects">Projects</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="https://github.com/marcus8448">GitHub</a></li>
-    </ul>
+    <nav>
+      <ul class="links">
+        <li><a href="/about">About</a></li>
+        <!--<li><a href="/blog">Blog</a></li>-->
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="https://github.com/marcus8448">GitHub</a></li>
+      </ul>
+    </nav>
   </header>
   <main id="main">
     {{- block "main" . -}}

@@ -26,7 +26,6 @@
     "icon" "/icon/external-link.svg"
     "text" "Project Page"
     "alt" "External Link Icon"
-    "invert" "true"
     ) -}}
     {{ if .Params.modrinth }}
     {{- partial "project-button.html" (dict
@@ -49,7 +48,6 @@
     "icon" "/icon/book.svg"
     "text" "Documentation"
     "alt" "Book Icon"
-    "invert" "true"
     ) -}}
     {{- partial "project-button.html" (dict
     "link" .Params.repository

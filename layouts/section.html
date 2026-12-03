@@ -16,9 +16,7 @@
         <ul class="tools">
           {{ range .Params.tools }}
           <li>
-            {{ $invert := eq (. | lower) "rust" }} <!--to keep formatting nice in HTML class string-->
-            <img src="/icon/{{ . | lower }}.svg" alt="{{ . }} icon" title="{{ . }}"
-                 class="{{ if $invert }} invert-dark {{ end }}">
+            <img src="/icon/{{ . | lower }}.svg" alt="{{ . }} icon" title="{{ . }}" >
           </li>
           {{ end }}
         </ul>

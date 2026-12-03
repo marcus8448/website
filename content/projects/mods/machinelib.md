@@ -18,7 +18,7 @@ Before MachineLib existed, Galacticraft used [UniversalComponents](https://githu
 to handle inventories, before transitioning to [LibBlockAttributes](https://github.com/AlexIIL/LibBlockAttributes).
 I decided to try and make my own implementation using the newly standardized transfer api,
 and created this project.
-MachineLib is attempts to take a &ldquo;batteries-included&rdquo; approach,
+MachineLib attempts to take a "batteries-included" approach,
 with tight integration between the storage and block implementations with a focus on developer ergonomics.
 
 

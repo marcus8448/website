@@ -1,0 +1,30 @@
+:root {
+  --text: #000;
+  --bg: #fff;
+  --main: #fff;
+}
+
+body {
+  display: block;
+  padding: 0;
+}
+
+.container {
+  max-width: unset;
+  padding: 0;
+}
+
+.blurb, p, figure, pre {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+body:has(main:not(:empty)) .page-header,
+body:has(main:not(:empty)) .page-footer {
+  display: none;
+}

@@ -49,7 +49,7 @@ body:has(main:not(:empty)) .page-footer {
 .page-header .heading {
   display: flex;
   align-items: center;
-  gap: 0.25rem;
+  gap: 0.5rem;
 }
 
 .page-header .heading .avatar {

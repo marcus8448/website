@@ -1,11 +1,11 @@
 baseURL = 'https://mlow.dev/'
 locale = 'en-ca'
-title = 'marcus8448'
-copyright = 'Copyright &copy; 2022–2026 marcus8448'
+title = 'Marcus Low'
+copyright = 'Copyright &copy; 2022–2026 Marcus Low'
 
 [params]
 blurb = "Hello world"
-author = "marcus8448"
+author = "Marcus Low"
 
 [build.buildStats]
 enable = true

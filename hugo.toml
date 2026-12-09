@@ -3,6 +3,8 @@ locale = 'en-ca'
 title = 'Marcus Low'
 copyright = 'Copyright &copy; 2022–2026 Marcus Low'
 
+disableKinds = ["sitemap", "robotstxt"]
+
 [params]
 blurb = "Hello world"
 author = "Marcus Low"

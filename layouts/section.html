@@ -1,4 +1,5 @@
 {{ define "main" }}
+<main id="main">
 {{ .Content }}
 <ul class="index">
   {{ with .CurrentSection }}
@@ -37,8 +38,5 @@
   {{ end }}
   {{ end }}
 </ul>
-{{ end }}
-
-{{ define "css" }}
-{{- partial "css.html" "section.css" "section.css" -}}
+</main>
 {{ end }}

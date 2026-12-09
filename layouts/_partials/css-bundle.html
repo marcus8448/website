@@ -14,7 +14,7 @@
 {{- else -}}
   {{- range .files -}}
     {{- with resources.Get . -}}
-      <link rel="stylesheet" href="{{.RelPermalink }}">
+      <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{- end -}}
   {{- end -}}
 {{- end -}}

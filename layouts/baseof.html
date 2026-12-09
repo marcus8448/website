@@ -21,13 +21,12 @@
   <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/28928887?size=48" sizes="48x48">
   <link rel="apple-touch-icon" href="https://avatars.githubusercontent.com/u/28928887?size=180" sizes="180x180">
 
-  {{- with (templates.Defer (dict "key" "global")) -}}
-  {{- partial "css-bundle.html" (dict "files" (slice "vars.css" "base.css" "layout.css" "content.css" "util.css") "name" "css/bundle.css" ) -}}
-  {{- partial "mobile-css.html" "mobile.css" -}}
-  {{- partial "css-print.html" "print.css" -}}
+  {{- partial "css-bundle.html" (dict "files" (slice "css/vars.css" "css/base.css" "css/layout.css" "css/content.css" "css/util.css") "name" "css/main.css" ) -}}
+  {{- if not .IsHome -}}
+  {{- partial "css-bundle.html" (dict "files" (slice "css/page.css" "css/section.css" "css/project.css" "css/code.css") "name" "css/extra.css" ) -}}
   {{- end -}}
-  {{- block "css" . -}}
-  {{- end -}}
+  {{- partial "css-mobile.html" "css/mobile.css" -}}
+  {{- partial "css-print.html" "css/print.css" -}}
 </head>
 <body>
 <a class="kbd-nav" href="#main">Skip to content</a>
@@ -56,11 +55,8 @@
       </ul>
     </nav>
   </header>
-  <main id="main">
-    {{- block "main" . -}}
-    {{- .Content -}}
-    {{- end -}}
-  </main>
+  {{- block "main" . -}}
+  {{- end -}}
   <footer class="page-footer">
     <small>{{ .Site.Copyright | safeHTML }}</small>
     <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><small>CC&nbsp;BY-NC-SA&nbsp;4.0</small></a>

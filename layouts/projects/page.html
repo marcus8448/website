@@ -4,7 +4,7 @@
 {{ end }}
 
 {{ define "main" }}
-<article>
+<main id="main">
   <header class="icon-title">
     {{- if .Params.icon -}}
     <img referrerpolicy="no-referrer" src="{{ .Params.icon }}" class="icon" alt="{{ .Title | plainify }}">
@@ -56,7 +56,7 @@
     "alt" "Git Icon"
     ) -}}
   </footer>
-</article>
+</main>
 {{- end -}}
 
 {{- define "css" -}}

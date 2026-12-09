@@ -5,6 +5,7 @@
 .sub {
   line-height: 1;
   font-size: 0.9rem;
+  margin-block: 0.125rem
 }
 
 /*noinspection CssOverwrittenProperties*/

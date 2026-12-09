@@ -1,5 +1,6 @@
 .content h1 {
   line-height: 1.2;
+  margin-bottom: 0.75rem;
 }
 
 .content h2,
@@ -66,7 +67,7 @@
 }
 
 .content li {
-  margin-block: 0.125rem;
+  margin-bottom: 0.25rem;
   line-height: 1.6;
 }
 
@@ -91,8 +92,7 @@
 }
 
 .content figure figcaption {
-  margin-bottom: 0.25rem;
-  font-size: smaller;
+  font-size: 0.9rem;
   color: var(--fig);
 }
 

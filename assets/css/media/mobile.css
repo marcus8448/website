@@ -34,7 +34,7 @@ body {
     text-align: unset;
 
     padding-inline: clamp(0.5rem, 5vw, 2rem);
-    padding-top: 0.25rem;
+    padding-top: 0.5rem;
     gap: 1.5rem;
   }
 }

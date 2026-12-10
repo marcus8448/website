@@ -88,6 +88,10 @@ body:has(main:not(:empty)) .page-footer {
   margin-top: 1rem;
 }
 
+.page-footer small {
+  line-height: 1.2;
+}
+
 .kbd-nav {
   position: absolute;
   left: 0.5rem;

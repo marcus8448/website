@@ -11,8 +11,9 @@ curseforge = "galacticraft-legacy"
 tools = [ "Java", "Gradle" ]
 +++
 
-I started to contribute to Galacticraft through issue/bug reports in 2017 and basic pull requests in 2018.
-In 2019, I was invited to work on Galacticraft 5 (called Galacticraft: Rewoven at the time),
+I started to contribute to Galacticraft through bug reports in 2017,
+before opening my first pull requests in 2018.
+In 2019, I was invited to work on Galacticraft 5 (at the time, called Galacticraft: Rewoven),
 which I contributed to until 2026.
 
 ## Contribution highlights

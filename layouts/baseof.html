@@ -25,8 +25,8 @@
   {{- if not .IsHome -}}
   {{- partial "css-bundle.html" (dict "files" (slice "css/page.css" "css/section.css" "css/project.css" "css/code.css") "name" "css/extra.css" ) -}}
   {{- end -}}
-  {{- partial "css-mobile.html" "css/mobile.css" -}}
-  {{- partial "css-print.html" "css/print.css" -}}
+  {{- partial "css-mobile.html" "css/media/mobile.css" -}}
+  {{- partial "css-print.html" "css/media/print.css" -}}
 </head>
 <body>
 <a class="kbd-nav" href="#main">Skip to content</a>

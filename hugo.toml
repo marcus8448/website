@@ -1,7 +1,7 @@
 baseURL = 'https://mlow.dev/'
 locale = 'en-ca'
 title = 'Marcus Low'
-copyright = 'Copyright &copy; 2022–2026 Marcus Low'
+copyright = 'Copyright &copy; 2022–2027 Marcus Low'
 
 disableKinds = ["sitemap", "robotstxt"]
 
